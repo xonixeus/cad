@@ -2,6 +2,13 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.7.1 — 2026-11-29 — Issues without a project
+
+| Change | Files |
+| --- | --- |
+| Charter v5.7.1: an agent whose issue belongs to no project stops and uses no client repository, even one the workspace lists as available, and asks for the issue to be moved into the client's project | `TEAM.md` §2 |
+| Client repositories are attached only as project resources; the workspace repository list, which every task sees, holds only `cad`. Each client project's description names only that client | `governance/ENVIRONMENT.md`, `docs/SETUP.md` B3 |
+
 ## v5.7 — 2026-11-29 — Resume tailoring skills
 
 | Change | Files |

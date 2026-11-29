@@ -112,7 +112,9 @@ Get the client's agreement before storing their career history, contact details 
 
 ### B3. Create the client's project
 
-Create a project (for example **CAD: Alex**) and add two resources: `cad` and the client repository, both on `main`. If the client will use base resumes, add one project per base, linked to the same two repositories.
+Create a project (for example **CAD: Alex**) and add two resources: `cad` and the client repository, both on `main`. If the client will use base resumes, add one project per base, linked to the same two repositories. Give the project a description that names only this client.
+
+Do not add client repositories to the workspace's repository list (`multica repo add`): tasks on issues without a project see that list. Only `cad` belongs there.
 
 Every issue for this client must belong to one of their projects so the agent gets the right repositories.
 
