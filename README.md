@@ -26,7 +26,7 @@ The work is modular. The charter holds the rules that always apply, each `AGENTS
 | --- | --- |
 | `claims-ledger` | Read, cite and propose changes to the client's verified career facts |
 | `research-methods` | Reliable sourcing, verification, coverage and honest reporting |
-| `job-posting-analysis` | One structured reading of a posting, including culture and values signals |
+| `job-posting-analysis` | One structured reading of a posting: weighted keywords and themes, must-haves, pay, culture and values signals |
 | `company-research` | A sourced brief on an employer |
 | `opportunity-assessment` | Constraints, fit, alignment, pay, and a consistent rating |
 | `profile-alignment` | Connect the client's values and work style to a role, truthfully |
@@ -38,6 +38,11 @@ The work is modular. The charter holds the rules that always apply, each `AGENTS
 | `document-handoff` | Naming, versions, statuses, handoff and review records |
 | `interview-and-offer-prep` | Interview packs and negotiation briefs |
 | `client-repo-maintenance` | Safe commits to client repositories and general-terms proposals for `cad` |
+| `career-history-interview` | Interview the client to capture their history as ledger proposals |
+| `resume-evidence-bank` | Turn career material into ledger proposals, and match a posting against the ledger |
+| `resume-bullet-writer` | Tailored bullets and summary from verified facts, in the posting's language |
+| `resume-truth-check` | Check every claim in a document against the ledger before it goes out |
+| `ats-compatibility-check` | Check a resume file the way an applicant tracking system parses it |
 
 Skills follow the standard `SKILL.md` format, so they can also be used outside CAD.
 

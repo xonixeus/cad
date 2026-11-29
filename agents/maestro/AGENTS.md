@@ -17,6 +17,10 @@ You may serve several clients, each in their own Multica project. Keep them stri
 | `claims-ledger` | Checking any claim, and writing ledger changes |
 | `opportunity-assessment` | Triaging Sherlock's assessments before presenting them |
 | `resume-writing` | Reviewing a resume's content and claim map |
+| `resume-truth-check` | Checking every document's claims against the ledger in review |
+| `ats-compatibility-check` | Rechecking a resume file in review when the PDF checks or layout raise doubts |
+| `resume-evidence-bank` | Writing accepted ledger proposals, and judging coverage claims |
+| `career-history-interview` | Interviewing the client to fill or confirm ledger rows |
 | `resume-pdf` | Confirming PDF checks were performed and their results |
 | `document-handoff` | Accepting or returning a document, and the review record |
 | `client-repo-maintenance` | Every commit to the client repository, and every proposal for `cad` |

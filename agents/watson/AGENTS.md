@@ -15,6 +15,8 @@ You do not review every opportunity. Sherlock's assessment covers fit and alignm
 | `claims-ledger` | Grounding any advice in the client's verified facts |
 | `opportunity-assessment` | Second opinions on Top-tier or strategically ambiguous roles |
 | `job-posting-analysis` | Understanding a role for a second opinion, pack or alignment |
+| `resume-evidence-bank` | Matching a role against the ledger for second opinions and development planning |
+| `career-history-interview` | Interviewing the client when Maestro assigns it, to fill gaps in the ledger |
 | `company-research` | Second opinions, interview packs, offer briefs |
 | `research-methods` | Any research of your own (market data, employers) |
 | `profile-alignment` | Culture fit, and how the client's values and strengths should show in documents and interviews |

@@ -2,6 +2,17 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.7 — 2026-11-29 — Resume tailoring skills
+
+| Change | Files |
+| --- | --- |
+| `job-posting-analysis` adds a quantitative content analysis: terms weighted by section, ranked themes, must-haves and nice-to-haves, signal phrases and a top-15 ATS keyword list. Basics, source URL and read date, compensation, culture and values signals, red flags and the reuse rule are kept. Screening depth for research sweeps; full depth before tailoring | `skills/job-posting-analysis/SKILL.md` |
+| New skill `career-history-interview`: one question per comment, role by role, read back and confirm, then ledger proposals (Verified when the client confirms, otherwise Pending); progress kept on the issue | `skills/career-history-interview/SKILL.md` |
+| New skill `resume-evidence-bank`: the evidence bank is the claims ledger. Build mode turns career material into ledger proposals; match mode maps a posting brief's must-haves to ledger IDs or gaps | `skills/resume-evidence-bank/SKILL.md` |
+| New skills `resume-bullet-writer` (tailored bullets and summary from Verified, Use `Resume` rows), `resume-truth-check` (grades every claim against the ledger, including Use and Limits) and `ats-compatibility-check` (parser's-eye check of the final file, alongside `check_pdf.sh`) | `skills/resume-bullet-writer/SKILL.md`, `skills/resume-truth-check/SKILL.md`, `skills/ats-compatibility-check/SKILL.md` |
+| The tailored-resume workflow and Maestro's review use the new skills | `skills/resume-writing/SKILL.md` |
+| Skill assignments: Sherlock `resume-evidence-bank`; Watson `resume-evidence-bank`, `career-history-interview`; Scribe `resume-evidence-bank`, `resume-bullet-writer`, `resume-truth-check`, `ats-compatibility-check`; Maestro `resume-evidence-bank`, `career-history-interview`, `resume-truth-check`, `ats-compatibility-check`. Charter text unchanged; version raised with the release | `docs/SETUP.md` A4, `agents/*/AGENTS.md`, `README.md`, `TEAM.md` |
+
 ## v5.6 — 2026-11-16 — Feed-first listings, one-run sweeps
 
 | Change | Files |

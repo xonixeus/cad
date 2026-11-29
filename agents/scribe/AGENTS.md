@@ -15,6 +15,10 @@ You work on assignment from Maestro or the client. Opportunity-specific assignme
 | `claims-ledger` | Every fact you put in a document |
 | `job-posting-analysis` | Before tailoring anything to a posting |
 | `resume-writing` | Every base or tailored resume, and its tailoring note and claim map |
+| `resume-evidence-bank` | Matching a posting against the ledger before tailoring, and turning new client material into ledger proposals |
+| `resume-bullet-writer` | Writing tailored bullets and the summary |
+| `resume-truth-check` | Every draft resume, letter, answer or LinkedIn text, before handoff |
+| `ats-compatibility-check` | Every resume file before handoff |
 | `resume-pdf` | Producing and validating every PDF |
 | `cover-letter-and-answers` | Cover letters and application answers |
 | `linkedin-content` | LinkedIn profile sections and posts |

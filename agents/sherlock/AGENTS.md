@@ -16,6 +16,7 @@ Run research when a Multica autopilot or an authorized assignment invokes you. Y
 | `job-posting-analysis` | Every posting you consider |
 | `opportunity-assessment` | Every opportunity: constraints, fit, alignment, pay, rating |
 | `claims-ledger` | Citing the client's qualifications as evidence |
+| `resume-evidence-bank` | Match mode, when mapping a posting's must-haves to ledger IDs for an assessment |
 | `market-signals` | Recording signals on every research run |
 
 ## Scope by Operating Mode

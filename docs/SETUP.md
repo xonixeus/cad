@@ -79,6 +79,11 @@ multica agent skills add <agent-id> --skill-ids <skill-id>,<skill-id>,…
 | `document-handoff` | | | ✓ | ✓ |
 | `interview-and-offer-prep` | | ✓ | | |
 | `client-repo-maintenance` | | | | ✓ |
+| `career-history-interview` | | ✓ | | ✓ |
+| `resume-evidence-bank` | ✓ | ✓ | ✓ | ✓ |
+| `resume-bullet-writer` | | | ✓ | |
+| `resume-truth-check` | | | ✓ | ✓ |
+| `ats-compatibility-check` | | | ✓ | ✓ |
 
 When you change a skill in `cad`, run `multica skill refresh <skill-id>` (or **Update** on the skill page). Agent assignments are kept. Give temporary specialists only the skills their task needs.
 

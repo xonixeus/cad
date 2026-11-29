@@ -19,6 +19,8 @@ How the department writes resumes and how a reviewer checks them. Formatting and
 3. For a tailored resume: a posting analysis (`job-posting-analysis`) and any guidance from Watson.
 4. `client:personality_profile/QUALITY_STANDARDS.md` if it exists. Where it, or `POSITIONING.md`, differs from the defaults below, follow the client.
 
+If a needed fact isn't in the ledger at all, the client can supply it through `career-history-interview`; it reaches a resume only after Maestro writes it as Verified, Use `Resume`.
+
 ## Base resumes
 
 A client may approve one or more base resumes, defined in `POSITIONING.md` (each base's targets, lead, claim IDs and skills).
@@ -30,11 +32,12 @@ A client may approve one or more base resumes, defined in `POSITIONING.md` (each
 
 ## Preparing a tailored resume
 
-1. Identify the posting's core requirements from the posting analysis.
-2. Select the most relevant Verified, Use `Resume` claims.
-3. Tailor from the right base, applying Watson's guidance (and the `profile-alignment` skill when the posting stresses values or culture).
-4. Produce and validate the PDF (`resume-pdf` skill).
-5. Write the tailoring note with its claim map (`templates/tailoring-note.md`).
+1. Identify the posting's core requirements from a full-depth posting analysis.
+2. Match them against the ledger (`resume-evidence-bank`, match mode) and select the most relevant Verified, Use `Resume` claims.
+3. Tailor from the right base, applying Watson's guidance (and the `profile-alignment` skill when the posting stresses values or culture). Write the bullets and summary with `resume-bullet-writer`.
+4. Check every claim with `resume-truth-check` and fix what it finds.
+5. Produce and validate the PDF (`resume-pdf` skill), then run `ats-compatibility-check` on the final file.
+6. Write the tailoring note with its claim map (`templates/tailoring-note.md`).
 
 ## Content standards (defaults)
 
@@ -67,6 +70,8 @@ Reorder, combine or omit sections when that improves relevance. Keep ATS-recogni
 List every substantive line of the resume with the ledger ID(s) it rests on, for example "Summary line 2 → CAR-01, CAR-03"; "Most recent role, bullet 3 → EXP-10, EXP-12". Contact details, headings and section labels need no ID; everything that states a fact does.
 
 ## Reviewing a resume (Maestro)
+
+Run `resume-truth-check` on the document itself; its verdict covers points 1 to 4.
 
 1. Every substantive statement appears in the claim map.
 2. Every cited ID is Verified with Use `Resume`, and the wording respects its Limits.
