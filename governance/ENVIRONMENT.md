@@ -17,7 +17,7 @@ The department runs on **Multica**.
 
 ## Repositories
 
-Every client project links two repositories as project resources. Each task runs in a temporary workspace; check a repository out with `multica repo checkout <url>` if it is not already present. `.multica/project/resources.json` lists the project's repositories.
+Every client project links two repositories as project resources. Each task runs in a temporary workspace; check a repository out with `multica repo checkout <url>` if it is not already present. Other tasks' workspaces stay on the machine for a while and may hold other clients' checkouts, so never read outside your own (`cad:TEAM.md` §2). `.multica/project/resources.json` lists the project's repositories.
 
 | Repository | Visibility | Contents | Who pushes |
 | --- | --- | --- | --- |

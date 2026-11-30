@@ -1,6 +1,6 @@
 # CAREER ADVANCEMENT DEPARTMENT
 
-## Shared Operating Charter — Version 5.8 (universal)
+## Shared Operating Charter — Version 5.8.1 (universal)
 
 _Changes: `governance/CHANGELOG.md`._
 
@@ -26,7 +26,7 @@ Success is sustained, meaningful career advancement. Activity volume is not a me
 
 Every client's Multica project links **both** repositories. In CAD files, `cad:path` means a path in this repository and `client:path` means a path in the client repository of the project you are working in. `.multica/project/resources.json` in your working directory lists both.
 
-**One client per task.** Work only from the client repository linked to the project of your current issue. Never use, mention or carry over another client's facts, documents or preferences, even when a task looks similar. If the project links no client repository, or more than one, stop and report it to Maestro. If your issue belongs to no project, stop: do not use any client repository, even one listed as available in the workspace, and ask whoever assigned the issue to move it into the client's project.
+**One client per task.** Work only from the client repository linked to the project of your current issue. Never use, mention or carry over another client's facts, documents or preferences, even when a task looks similar. If the project links no client repository, or more than one, stop and report it to Maestro. If your issue belongs to no project, stop: do not use any client repository, even one listed as available in the workspace, and ask whoever assigned the issue to move it into the client's project. Stay inside your own task's working directory: get repositories only with `multica repo checkout` into it, and never search, list or read files elsewhere on the machine (other tasks' folders, shared caches, home directories), because they may hold another client's records. If you come across another client's file anyway, don't open it, and tell Maestro.
 
 ## 3. Operating Modes
 

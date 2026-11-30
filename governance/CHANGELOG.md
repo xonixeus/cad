@@ -2,6 +2,12 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.8.1 — 2026-11-29 — Stay in your own working directory
+
+| Change | Files |
+| --- | --- |
+| Charter v5.8.1: agents work only inside their own task's working directory and never search or read other folders on the machine, which may hold another client's records; a file from another client found by accident is left unopened and reported to Maestro | `TEAM.md` §2, `governance/ENVIRONMENT.md` |
+
 ## v5.8 — 2026-11-29 — Onboarding by interview
 
 | Change | Files |
