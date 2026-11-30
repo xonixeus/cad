@@ -39,6 +39,13 @@ Sherlock and Watson get a headless browser through the **Playwright MCP server**
 - Node.js 22 and npm, the `@playwright/mcp` package pinned to an exact version, and Playwright's Chromium with its system libraries.
 - Run it headless and isolated (`--headless --isolated --browser chromium`) so each run has a fresh in-memory profile with no saved cookies or logins. Set `--output-dir` to a directory outside task workspaces.
 
+## Job-alert mailbox (runtime requirements)
+
+Clients' saved-search alerts from job boards arrive by email at each client's job-alert address (`client:CLIENT.md`). Sherlock reads them through the **`job-alerts` MCP server**, attached only to Sherlock. It is read-only and holds no credentials: it forwards two requests (list one address's emails since a date; read one email) to a local service that holds the mail provider's API key and answers only for an allowlist of client addresses. The key is kept away from agents because a key that can read received mail can usually also send mail.
+
+- An inbound-capable mail provider whose API lets a program list and read received mail without a public webhook (for example Resend receiving on a subdomain with its MX record).
+- The local service runs as its own system user, reads the key from a root-only file, and listens on a local socket that only the agents' user can reach.
+
 ## PDF production (runtime requirements)
 
 The runtime that executes Scribe's tasks must provide the following. Verify them on first use and report anything missing.

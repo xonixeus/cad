@@ -2,6 +2,16 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.9 — 2026-11-30 — Job-alert emails and Y Combinator
+
+| Change | Files |
+| --- | --- |
+| Job boards that need a login or block automated browsers reach Sherlock as the client's own saved-search alert emails, read through the read-only `job-alerts` tools at the client's job-alert address only. Alerts are leads: senders are checked (SPF/DKIM), every in-scope role is verified on the employer's own posting, and no agent signs in to a board | `skills/research-methods/SKILL.md`, `agents/sherlock/AGENTS.md` |
+| Y Combinator's public job pages (`ycombinator.com/jobs/role/…`, `workatastartup.com/jobs`) added as a job-board source that needs no login | `skills/research-methods/SKILL.md`, `agents/sherlock/AGENTS.md` |
+| Setup: A6 job-alert mailbox (read-only local service, key never in an agent's environment), B8 per-client alert address and alerts; the Research autopilot prompt names both new sources | `docs/SETUP.md`, `governance/ENVIRONMENT.md` |
+| Client template gains a "Job-alert address" row | `templates/client/CLIENT.md` |
+| Charter version only (no rule changes) | `TEAM.md` |
+
 ## v5.8.1 — 2026-11-29 — Stay in your own working directory
 
 | Change | Files |

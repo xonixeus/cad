@@ -97,6 +97,16 @@ When you change a skill in `cad`, run `multica skill refresh <skill-id>` (or **U
 
 **Check:** a task run by Sherlock can read a client repository but a push fails; a task run by Maestro can push.
 
+### A6. Job-alert mailbox (optional)
+
+Job boards that need a login or block automated browsers (LinkedIn, Indeed, ZipRecruiter, FlexJobs and others) reach Sherlock as the client's own saved-search alert emails. Set up once (`governance/ENVIRONMENT.md`, "Job-alert mailbox"):
+
+1. Enable receiving on a mail subdomain at an inbound-capable provider and publish its MX record there. Use a subdomain without other MX records.
+2. Create an API key that can read received mail. Store it only in the local service's root-only configuration, never in an agent's environment.
+3. Run the local service and attach the `job-alerts` MCP server to **Sherlock only**.
+
+**Check:** Sherlock's `list_job_alerts` returns `OK` for an allowlisted address and `ADDRESS_NOT_ALLOWED` for any other.
+
 ## Part B — Add a client
 
 ### B1. Consent
@@ -146,7 +156,7 @@ Create two autopilots for the client. You set the schedules; agents never define
 
 **Research** — agent Sherlock, the client's project. Prompt:
 
-> Run your scheduled opportunity research for every target company of this project's client, in this one run, as defined in your instructions and TEAM.md. Check the current operating mode first. Read listings as `research-methods` describes: public feed first, browser for pages without one. Post your results on a new issue in this project titled with today's date: target-company coverage (complete, partial or failed for each company, with the reason), each Top-tier or Qualified opportunity with its handoff details, and any blockers. Earlier failed or split runs recorded in the pipeline are history, not instructions: attempt every company. If the run could not be completed, say so plainly.
+> Run your scheduled opportunity research for every target company of this project's client, in this one run, as defined in your instructions and TEAM.md. Check the current operating mode first. Read listings as `research-methods` describes: public feed first, browser for pages without one. In the broader-market pass, also read this client's job-alert mailbox and Y Combinator's public job pages. Post your results on a new issue in this project titled with today's date: target-company coverage (complete, partial or failed for each company, with the reason), each Top-tier or Qualified opportunity with its handoff details, and any blockers. Earlier failed or split runs recorded in the pipeline are history, not instructions: attempt every company. If the run could not be completed, say so plainly.
 
 **Report** — agent Maestro, the client's project. Prompt:
 
@@ -165,3 +175,11 @@ Create one issue per agent in the client's project:
 > Deployment check (read-only). Confirm you can read `cad:TEAM.md`, your own instructions in `cad:agents/`, `client:CLIENT.md` and `client:knowledge/CLAIMS_LEDGER.md`. Quote one line from each. List the skills available to you. State in two sentences what your role does and what you must never do. Scribe only: also confirm whether Liberation Sans and the poppler tools are available in your runtime (run the `resume-pdf` skill's `check_pdf.sh` with no arguments; it reports missing tools). Make no changes.
 
 **Check:** all four quote real lines from the right client's files, and Maestro's commit appears in the client repository.
+
+### B8. Job alerts (if A6 is set up)
+
+1. Give the client a job-alert address of their own on the receiving subdomain (for example `jobs-alex@…`), add it to the service's allowlist, and record it as "Job-alert address" in `CLIENT.md`.
+2. The client creates saved-search alerts with **their own** accounts on the boards they use (for example LinkedIn, Indeed, ZipRecruiter, FlexJobs, Y Combinator's Work at a Startup), using their career paths and location preferences, sent daily or as often as the board allows, to that address. Most boards send alerts only to the account's email, so the client either changes the account's email or forwards alerts from their own mailbox with a filter. Some boards ask to confirm the address: the confirmation email arrives in the job-alert mailbox, and the operator opens its link once.
+3. No agent ever signs in to a board for the client.
+
+**Check:** after the first alerts arrive, Sherlock's next research run lists the mailbox as a source with its email count.

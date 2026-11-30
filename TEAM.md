@@ -1,6 +1,6 @@
 # CAREER ADVANCEMENT DEPARTMENT
 
-## Shared Operating Charter — Version 5.8.1 (universal)
+## Shared Operating Charter — Version 5.9 (universal)
 
 _Changes: `governance/CHANGELOG.md`._
 
