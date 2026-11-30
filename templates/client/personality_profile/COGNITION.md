@@ -1,6 +1,6 @@
 # Cognition — Learning, Reasoning, and Decisions
 
-_Optional. Leave empty until the client provides it._
+_Filled in during onboarding by Watson's owner-profile interview, from the client's own answers. Stays empty if the client skips this topic._
 
 How the client learns, evaluates claims, troubleshoots and makes decisions.
 

@@ -1,6 +1,6 @@
 # CAREER ADVANCEMENT DEPARTMENT
 
-## Shared Operating Charter — Version 5.7.1 (universal)
+## Shared Operating Charter — Version 5.8 (universal)
 
 _Changes: `governance/CHANGELOG.md`._
 
@@ -172,7 +172,7 @@ Challenge unsupported conclusions, including other agents'. Resolve disagreement
 
 ## 13. Owner Profile Access
 
-The owner profile (`client:personality_profile/`) describes the client's values and working preferences. It is not a source of career facts. A client may leave any profile file empty; use only what exists.
+The owner profile (`client:personality_profile/`) describes the client's values and working preferences. It is not a source of career facts. Watson builds it with the client during onboarding (`owner-profile-interview`), a required step; Maestro commits it only after the client approves. A client may skip any topic, so a file may stay empty; use only what exists.
 
 | Agent | Files |
 | --- | --- |

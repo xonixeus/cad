@@ -84,6 +84,7 @@ multica agent skills add <agent-id> --skill-ids <skill-id>,<skill-id>,…
 | `resume-bullet-writer` | | | ✓ | |
 | `resume-truth-check` | | | ✓ | ✓ |
 | `ats-compatibility-check` | | | ✓ | ✓ |
+| `owner-profile-interview` | | ✓ | | |
 
 When you change a skill in `cad`, run `multica skill refresh <skill-id>` (or **Update** on the skill page). Agent assignments are kept. Give temporary specialists only the skills their task needs.
 
@@ -118,13 +119,19 @@ Do not add client repositories to the workspace's repository list (`multica repo
 
 Every issue for this client must belong to one of their projects so the agent gets the right repositories.
 
-### B4. Build the client's knowledge base
+### B4. Onboard the client
 
-Create an issue in the client's project, assigned to Maestro:
+The client is onboarded by two interviews, in this order. Both run on Multica issues in the client's project, one question per comment. If the client uses Multica, subscribe them to both issues and they answer there; otherwise you relay their answers. Don't collect the client's materials yourself: Maestro asks for any document it needs during the interview.
 
-> Onboard this client. Read `client:CLIENT.md` and the README of every folder in the client repository. Gather the client's career history, objectives and preferences from the materials I attach and from the client's answers, and build `knowledge/CLAIMS_LEDGER.md`, `CAREER_OBJECTIVES.md` and `JOB_SEARCH_PREFERENCES.md`. Mark every claim Pending until the client confirms it. Send me the questions that need the client's confirmation in one list.
+**1. Career history (Maestro, `career-history-interview`).** Create an issue in the client's project, assigned to Maestro:
 
-Then ask Watson for a first `POSITIONING.md` proposal once the ledger has Verified rows.
+> Onboard this client. Read `client:CLIENT.md` and the README of every folder in the client repository. Interview the client on this issue with the `career-history-interview` skill to build `knowledge/CLAIMS_LEDGER.md` (and `SOURCE_REGISTER.md` for any document they share), and fill the "Contact details for documents" table in `CLIENT.md` from the confirmed "Profile and contact" rows. Then ask, one question at a time, what you need for `knowledge/CAREER_OBJECTIVES.md` (including the operating mode), `JOB_SEARCH_PREFERENCES.md` and `TARGET_COMPANIES.md`. Record a fact as Verified only when the client confirmed it; everything else stays Pending. Commit after each confirmed block. When the interview is finished, open the owner-profile issue for Watson (step 2) in this project and subscribe the client to it.
+
+**2. Owner profile (Watson, `owner-profile-interview`). Required.** Watson interviews the client, drafts `personality_profile/` and gets the client's approval; Maestro then commits the approved files. The client may skip any topic, which leaves that file empty, but the interview itself is not optional. Maestro opens this issue at the end of step 1; if you open it yourself, assign it to Watson:
+
+> Build this client's owner profile with the `owner-profile-interview` skill: interview the client on this issue, draft each `client:personality_profile/` file, and get the client's approval. Then ask Maestro to commit the approved files.
+
+Onboarding is complete when both issues are done: the ledger has the client's confirmed history, the objectives, preferences and target companies are recorded, and the approved profile is committed. Then ask Watson for a first `POSITIONING.md` proposal, and turn on the client's autopilots (B6).
 
 ### B5. Report delivery
 

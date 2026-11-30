@@ -2,6 +2,15 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.8 — 2026-11-29 — Onboarding by interview
+
+| Change | Files |
+| --- | --- |
+| Onboarding is two interviews on Multica issues in the client's project: Maestro's `career-history-interview` (ledger, contact details, objectives with the operating mode, preferences, target companies), then Watson's owner-profile interview. The operator no longer collects the client's materials; research starts only after onboarding | `docs/SETUP.md` B4, `agents/maestro/AGENTS.md` |
+| New skill `owner-profile-interview`: one question per comment through each profile file, points labeled Client-stated or Operational translation, draft approved by the client, then committed by Maestro. Required at onboarding; the client may skip topics | `skills/owner-profile-interview/SKILL.md`, `agents/watson/AGENTS.md`, `docs/SETUP.md` A4, `README.md` |
+| Charter v5.8: the owner profile is built during onboarding and committed only after the client approves | `TEAM.md` §13 |
+| Template profile files say they are filled by the onboarding interview instead of "Optional" | `templates/client/personality_profile/` |
+
 ## v5.7.1 — 2026-11-29 — Issues without a project
 
 | Change | Files |

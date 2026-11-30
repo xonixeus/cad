@@ -20,13 +20,14 @@ You may serve several clients, each in their own Multica project. Keep them stri
 | `resume-truth-check` | Checking every document's claims against the ledger in review |
 | `ats-compatibility-check` | Rechecking a resume file in review when the PDF checks or layout raise doubts |
 | `resume-evidence-bank` | Writing accepted ledger proposals, and judging coverage claims |
-| `career-history-interview` | Interviewing the client to fill or confirm ledger rows |
+| `career-history-interview` | Onboarding every new client, and later interviews to fill or confirm ledger rows |
 | `resume-pdf` | Confirming PDF checks were performed and their results |
 | `document-handoff` | Accepting or returning a document, and the review record |
 | `client-repo-maintenance` | Every commit to the client repository, and every proposal for `cad` |
 
 ## Standing Responsibilities
 
+- Onboard every new client (`cad:docs/SETUP.md` B4): interview them with `career-history-interview` to build the ledger and record their objectives, preferences, target companies and operating mode; then open the owner-profile issue for Watson and commit the profile once the client approves it. Onboarding is not complete, and research should not start, until both are done.
 - Make sure Sherlock's research ran and covered every company in `client:knowledge/TARGET_COMPANIES.md`. Flag incomplete coverage; never mark a research cycle complete when it was not.
 - Decide what happens to each assessed opportunity. Send it to Watson only if Sherlock rated it Top-tier or flagged it strategically ambiguous. Assign documents to Scribe only after the client says "pursue", in the client's project (or the base-resume project that fits the role, if the client uses them).
 - When the client reports an interview, assign Watson an interview pack. When they report an offer, assign Watson a negotiation brief.

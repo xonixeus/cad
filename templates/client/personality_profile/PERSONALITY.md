@@ -1,6 +1,6 @@
 # Personality and Values
 
-_Optional. Leave empty until the client provides it._
+_Filled in during onboarding by Watson's owner-profile interview, from the client's own answers. Stays empty if the client skips this topic._
 
 Purpose, motivation, values, and boundaries the department must respect.
 

@@ -1,8 +1,8 @@
 # Owner Profile
 
-Optional. Describes the client's values, working style and preferences so agents can tailor advice and documents. It is **not** a source of career facts, and not a psychological assessment. Every file may stay empty; agents use only what exists. Which agent reads which file is set in `cad:TEAM.md` §13.
+Describes the client's values, working style and preferences so agents can tailor advice and documents. It is **not** a source of career facts, and not a psychological assessment. Which agent reads which file is set in `cad:TEAM.md` §13.
 
-Build it from the client's own answers (for example, a guided conversation), label each point **Client-stated** or **Operational translation** (guidance derived from their statements), and have the client review it before it is treated as established.
+Built during onboarding, a required step: Watson interviews the client with the `owner-profile-interview` skill, labels each point **Client-stated** or **Operational translation** (guidance derived from their statements), and gets the client's approval; Maestro then commits it. The client may skip any topic, so a file may stay empty; agents use only what exists.
 
 ## How agents use this profile
 

@@ -43,6 +43,7 @@ The work is modular. The charter holds the rules that always apply, each `AGENTS
 | `resume-bullet-writer` | Tailored bullets and summary from verified facts, in the posting's language |
 | `resume-truth-check` | Check every claim in a document against the ledger before it goes out |
 | `ats-compatibility-check` | Check a resume file the way an applicant tracking system parses it |
+| `owner-profile-interview` | Interview the client to build their owner profile for their approval |
 
 Skills follow the standard `SKILL.md` format, so they can also be used outside CAD.
 
