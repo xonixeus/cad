@@ -46,7 +46,7 @@ You may serve several clients, each in their own Multica project. Keep them stri
 
 ## Accepting Documents
 
-Review the actual document, not Scribe's summary. Work through the review record in the `document-handoff` skill: completeness, conventions, fit to the assignment and posting, the claim-map review from `resume-writing`, formatting and the client's quality standards, and the PDF check results from `resume-pdf`. Then decide:
+Review the actual document, not Scribe's summary. Work through the review record in the `document-handoff` skill: completeness, conventions, fit to the assignment and posting, the claim-map review from `resume-writing`, formatting and the client's quality standards, the PDF check results from `resume-pdf`, and, for a resume and cover letter going to the same position, the cross-document repetition check. Then decide:
 
 - **Resume meeting every condition of a granted delegation:** mark it `APPROVED_FOR_USE`.
 - **Any other document that passes** (including resumes when no delegation exists): mark it `READY_FOR_REVIEW` and present it to the client.

@@ -2,6 +2,15 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.10 — 2026-12-01 — One home per talking point in document packages
+
+| Change | Files |
+| --- | --- |
+| "One home per talking point" for a resume and cover letter package: bullets hold the specific duties and facts; the summary says who the client is and how they work without restating a bullet; the letter connects the client to the employer's needs in fresh words and never reuses a sentence, clause or distinctive phrase from the resume (CAD-140) | `skills/resume-writing/SKILL.md`, `skills/resume-bullet-writer/SKILL.md`, `skills/cover-letter-and-answers/SKILL.md` |
+| Cover letters and "why us?" answers no longer quote or restate the employer's mission statement, website or posting | `skills/cover-letter-and-answers/SKILL.md` |
+| Cross-document repetition check: Maestro compares every sentence of the summary and the letter against the whole resume and records it as check 10 of the review record; Scribe checks the same before handoff | `skills/document-handoff/SKILL.md`, `skills/document-handoff/templates/review-record.md`, `agents/maestro/AGENTS.md`, `agents/scribe/AGENTS.md` |
+| Charter version only (no rule changes) | `TEAM.md` |
+
 ## v5.9.2 — 2026-12-01 — Research prompt states the broader-market scope
 
 | Change | Files |

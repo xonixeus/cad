@@ -16,6 +16,7 @@
 | 7 | Titles official or approved alternatives | |
 | 8 | Formatting, clarity, consistency, ATS (and client quality standards) | |
 | 9 | PDF production and validation performed, with actual results | |
+| 10 | Package: summary and letter compared sentence by sentence with the whole resume; no repeats; letter does not restate the employer's own text (or "n/a — no package") | |
 
 ## Gaps against the posting
 - …

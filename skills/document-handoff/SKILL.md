@@ -68,6 +68,8 @@ An assignment is not complete until the document and its review information are 
 
 Use `templates/review-record.md` on the issue. When accepting, commit the PDF and its editable source to the employer folder (`client:deliverables/<Employer>/`, or `deliverables/base/` for base resumes) following `client-repo-maintenance`, and link the commit.
 
+**Packages.** When a resume and cover letter go to the same position, review them together, whichever arrives second. Compare every sentence of the resume summary and of the letter against the whole resume: no bullet restated, no sentence, clause or distinctive phrase reused, and no employer mission statement, website or posting text quoted or restated in the letter. Record the result in check 10 of the review record; when it fails, return the document to Scribe with the colliding lines side by side.
+
 Each folder has an `INDEX.md` that you keep current, newest first, using `templates/index.md`. Add a row when you commit a document, and update its status in the same way when the client approves it, so the repository always shows each file's current status.
 
 ## Stop and ask

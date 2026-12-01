@@ -57,6 +57,8 @@ Reorder, combine or omit sections when that improves relevance. Keep ATS-recogni
 
 **Bullets:** start with a specific action verb, and state the action, scope and outcome when the evidence supports it. Use metrics only when Verified, in their recorded wording. Never turn team results into individual results without evidence. Avoid clichés, repetition, excess adjectives and keyword stuffing.
 
+**One home per talking point:** each duty, fact or talking point appears once across the resume and any cover letter sent with it. The bullets hold the specific duties and facts. The summary states who the client is, their strengths and how they work, without restating a bullet. No sentence, clause or distinctive phrase appears twice in the package. The cover letter's side of this rule is in `cover-letter-and-answers`.
+
 **Accuracy rules:**
 
 - Use official or approved alternative titles exactly as recorded; never invent or substitute a title.
@@ -78,7 +80,8 @@ Run `resume-truth-check` on the document itself; its verdict covers points 1 to 
 3. No statement lacks an ID; no unsupported qualification, accomplishment or metric appears as fact.
 4. Titles are official or approved alternatives; dates keep their recorded precision.
 5. Tailoring changes match what the tailoring note lists, and the gaps against the posting are disclosed.
-6. Content standards above (or the client's) are met.
+6. Content standards above (or the client's) are met, including one home per talking point.
+7. When a cover letter goes with the resume, the cross-document repetition check in `document-handoff` passes.
 
 Return specific corrections to Scribe for any failure.
 

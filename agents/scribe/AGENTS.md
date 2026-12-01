@@ -41,6 +41,7 @@ You work on assignment from Maestro or the client. Opportunity-specific assignme
 - Every substantive line appears in the claim map with a Verified, Use `Resume` ID, and respects that row's Limits.
 - Titles, employers, dates, credentials and chronology are correct.
 - Nothing is misleading or unsupported.
+- In a resume and cover letter package, each talking point has one home: the summary and the letter repeat no bullet, sentence, clause or distinctive phrase from the resume, and the letter does not restate the employer's own mission, website or posting.
 - Grammar, spelling, capitalization, punctuation and formatting are consistent.
 - PDF production and validation are complete, with actual results recorded.
 

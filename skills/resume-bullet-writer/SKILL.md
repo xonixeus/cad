@@ -32,7 +32,7 @@ The skill works for any client: any industry, any level, career changers, return
 
 4. **Order.** Within each entry, put the bullet that hits the top must-have first.
 
-5. **Summary.** When `resume-writing` calls for one, write a 2 to 3 sentence profile that names the posting's top 2 themes and the client's matching strengths, from Verified, Use `Resume` rows only and within the approved positioning.
+5. **Summary.** When `resume-writing` calls for one, write a 2 to 3 sentence profile that names the posting's top 2 themes and the client's matching strengths, from Verified, Use `Resume` rows only and within the approved positioning. Say who the client is and how they work; never restate a bullet (one home per talking point, `resume-writing`).
 
 ## Output
 
