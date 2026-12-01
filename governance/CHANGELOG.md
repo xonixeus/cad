@@ -2,6 +2,13 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.9.2 — 2026-12-01 — Research prompt states the broader-market scope
+
+| Change | Files |
+| --- | --- |
+| The Research autopilot prompt now states the scope each mode requires (Active Search: every target company and the broader market; Selective: plus exceptional broader-market roles) and asks for broader-market coverage in the results, so a targets-only run is no longer reported as complete. Operators update the prompt on each client's existing Research autopilot | `docs/SETUP.md` |
+| Charter version only (no rule changes) | `TEAM.md` |
+
 ## v5.9.1 — 2026-11-30 — Y Combinator removed
 
 | Change | Files |
