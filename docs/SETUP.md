@@ -156,7 +156,7 @@ Create two autopilots for the client. You set the schedules; agents never define
 
 **Research** — agent Sherlock, the client's project. Prompt:
 
-> Run your scheduled opportunity research for every target company of this project's client, in this one run, as defined in your instructions and TEAM.md. Check the current operating mode first. Read listings as `research-methods` describes: public feed first, browser for pages without one. In the broader-market pass, also read this client's job-alert mailbox and Y Combinator's public job pages. Post your results on a new issue in this project titled with today's date: target-company coverage (complete, partial or failed for each company, with the reason), each Top-tier or Qualified opportunity with its handoff details, and any blockers. Earlier failed or split runs recorded in the pipeline are history, not instructions: attempt every company. If the run could not be completed, say so plainly.
+> Run your scheduled opportunity research for every target company of this project's client, in this one run, as defined in your instructions and TEAM.md. Check the current operating mode first. Read listings as `research-methods` describes: public feed first, browser for pages without one. In the broader-market pass, also read this client's job-alert mailbox. Post your results on a new issue in this project titled with today's date: target-company coverage (complete, partial or failed for each company, with the reason), each Top-tier or Qualified opportunity with its handoff details, and any blockers. Earlier failed or split runs recorded in the pipeline are history, not instructions: attempt every company. If the run could not be completed, say so plainly.
 
 **Report** — agent Maestro, the client's project. Prompt:
 
@@ -179,7 +179,7 @@ Create one issue per agent in the client's project:
 ### B8. Job alerts (if A6 is set up)
 
 1. Give the client a job-alert address of their own on the receiving subdomain (for example `jobs-alex@…`), add it to the service's allowlist, and record it as "Job-alert address" in `CLIENT.md`.
-2. The client creates saved-search alerts with **their own** accounts on the boards they use (for example LinkedIn, Indeed, ZipRecruiter, FlexJobs, Y Combinator's Work at a Startup), using their career paths and location preferences, sent daily or as often as the board allows, to that address. Most boards send alerts only to the account's email, so the client either changes the account's email or forwards alerts from their own mailbox with a filter. Some boards ask to confirm the address: the confirmation email arrives in the job-alert mailbox, and the operator opens its link once.
+2. The client creates saved-search alerts with **their own** accounts on the boards they use (for example LinkedIn, Indeed, ZipRecruiter, FlexJobs), using their career paths and location preferences, sent daily or as often as the board allows, to that address. Most boards send alerts only to the account's email, so the client either changes the account's email or forwards alerts from their own mailbox with a filter. Some boards ask to confirm the address: the confirmation email arrives in the job-alert mailbox, and the operator opens its link once.
 3. No agent ever signs in to a board for the client.
 
 **Check:** after the first alerts arrive, Sherlock's next research run lists the mailbox as a source with its email count.

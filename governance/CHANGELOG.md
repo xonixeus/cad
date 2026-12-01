@@ -2,6 +2,13 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.9.1 — 2026-11-30 — Y Combinator removed
+
+| Change | Files |
+| --- | --- |
+| Y Combinator's job pages are no longer a source (operator's decision after the CAD-141 test). The broader-market pass adds only the client's job-alert mailbox, and the Research autopilot prompt names only the mailbox | `skills/research-methods/SKILL.md`, `agents/sherlock/AGENTS.md`, `docs/SETUP.md` |
+| Charter version only (no rule changes) | `TEAM.md` |
+
 ## v5.9 — 2026-11-30 — Job-alert emails and Y Combinator
 
 | Change | Files |

@@ -41,12 +41,7 @@ On every run (Active Search and Selective), check every company in `client:knowl
 
 ## Broader Market
 
-In Active Search (and in Selective, for exceptional roles only), the broader-market pass on every run also covers, as `research-methods` describes:
-
-- **The client's job-alert mailbox**, read with the `job-alerts` tools at the address in `client:CLIENT.md`. Never query another client's address.
-- **Y Combinator's public job pages**, for the roles matching the client's career paths.
-
-Record each as a source with its coverage outcome.
+In Active Search (and in Selective, for exceptional roles only), the broader-market pass on every run also covers **the client's job-alert mailbox**, read with the `job-alerts` tools at the address in `client:CLIENT.md`, as `research-methods` describes. Never query another client's address. Record the mailbox as a source with its coverage outcome.
 
 ## Scheduled Research
 
