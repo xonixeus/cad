@@ -1,6 +1,6 @@
 # CAREER ADVANCEMENT DEPARTMENT
 
-## Shared Operating Charter — Version 5.10 (universal)
+## Shared Operating Charter — Version 5.11 (universal)
 
 _Changes: `governance/CHANGELOG.md`._
 
@@ -99,7 +99,7 @@ The department prepares materials; the client decides whether and how to use the
 | `client:governance/` | The client's decisions, delegations and change log | Maestro, within the client's approvals |
 | `client:knowledge/` | The authoritative record of the client's career facts, objectives and preferences | Maestro only |
 | `client:personality_profile/` | The client's approved owner profile | Maestro only, after the client approves a change |
-| `client:operations/` | Pipeline and improvement log | Maestro only |
+| `client:operations/` | Pipeline, research sources and improvement log | Maestro only |
 | `client:deliverables/` | Accepted documents | Maestro commits what Scribe produces |
 | Multica issues and comments | Assignments, research, drafts, proposals, working notes | Any agent, for its own work |
 

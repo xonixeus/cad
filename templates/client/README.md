@@ -8,7 +8,7 @@
 | `governance/` | The client's decisions, optional resume-approval delegation, change log |
 | `knowledge/` | The authoritative career record: claims ledger, objectives, preferences, positioning, target companies, source register |
 | `personality_profile/` | The client's approved owner profile (optional, every file may stay empty) |
-| `operations/` | Opportunity pipeline and improvement log |
+| `operations/` | Opportunity pipeline, research sources and improvement log |
 | `deliverables/` | Accepted documents |
 | `scripts/` | Client-specific automation (optional) |
 

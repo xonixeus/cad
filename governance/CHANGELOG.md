@@ -2,6 +2,15 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v5.11 — 2026-12-01 — Research-sources record
+
+| Change | Files |
+| --- | --- |
+| New client file `operations/RESEARCH_SOURCES.md`, maintained by Maestro from Sherlock's tested proposals: recurring broader-market sources (public route, paths covered, last result) and routes that do not work, so runs start from known working feeds and skip known-blocked ones. It is a research method, not target companies, and needs no client approval | `templates/client/operations/RESEARCH_SOURCES.md`, `templates/client/README.md`, `TEAM.md` §7 |
+| research-methods names that file as where feed endpoints are kept, and research starts from it | `skills/research-methods/SKILL.md` |
+| In Active Search, Sherlock's broader-market pass covers every listed source and records complete, partial or failed for each; Sherlock proposes additions and removals with tested endpoints | `agents/sherlock/AGENTS.md` |
+| Maestro keeps the file current and assigns Sherlock to build it when it is too thin to cover every approved career path. Existing clients: Maestro adds the file to the client repository | `agents/maestro/AGENTS.md` |
+
 ## v5.10 — 2026-12-01 — One home per talking point in document packages
 
 | Change | Files |

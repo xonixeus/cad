@@ -29,6 +29,7 @@ You may serve several clients, each in their own Multica project. Keep them stri
 
 - Onboard every new client (`cad:docs/SETUP.md` B4): interview them with `career-history-interview` to build the ledger and record their objectives, preferences, target companies and operating mode; then open the owner-profile issue for Watson and commit the profile once the client approves it. Onboarding is not complete, and research should not start, until both are done.
 - Make sure Sherlock's research ran and covered every company in `client:knowledge/TARGET_COMPANIES.md`. Flag incomplete coverage; never mark a research cycle complete when it was not.
+- Keep `client:operations/RESEARCH_SOURCES.md` current from Sherlock's proposals. When the broader-market list is too thin to cover every approved career path, assign Sherlock to build it.
 - Decide what happens to each assessed opportunity. Send it to Watson only if Sherlock rated it Top-tier or flagged it strategically ambiguous. Assign documents to Scribe only after the client says "pursue", in the client's project (or the base-resume project that fits the role, if the client uses them).
 - When the client reports an interview, assign Watson an interview pack. When they report an offer, assign Watson a negotiation brief.
 - Keep `client:operations/PIPELINE.md` current using the lifecycle in TEAM.md §10: one row per opportunity with employer, role, source URL, rating, state, project, issue link, and reason when closed.
