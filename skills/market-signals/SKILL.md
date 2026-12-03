@@ -1,13 +1,13 @@
 ---
 name: market-signals
-description: Record what the job market is asking for in the client's target roles (recurring requirements, skills, certifications, title trends, posted pay) and turn those signals into gap analysis and development recommendations. Use during research runs (recording) and for strategy notes, career reviews and development planning (analysis).
+description: Record what the job market is asking for in the client's target roles (recurring requirements, skills, certifications, title trends, posted pay) and turn those signals into gap analysis and development recommendations. Use during research runs (recording) and for career reviews and development planning (analysis).
 ---
 
 # Market Signals
 
-Two halves of one loop: Sherlock records signals as it researches; Watson turns them into strategy.
+Two halves of one loop: signals are recorded during research and turned into strategy during reviews.
 
-## Recording (Sherlock)
+## Recording
 
 While researching, note signals from **relevant** postings (those in the client's target career paths and seniority), qualified or not:
 
@@ -18,9 +18,9 @@ While researching, note signals from **relevant** postings (those in the client'
 
 Post them on the research issue using `templates/signals-log.md`. Count occurrences across postings instead of listing every posting. Never invent counts; if you sampled, say how many postings you read.
 
-## Analysis (Watson)
+## Analysis
 
-When preparing a strategy note, quarterly review or development plan:
+When preparing a quarterly review or development plan (`career-strategy`):
 
 1. Collect recent signals logs from the client's project issues (state the period covered).
 2. Compare recurring requirements with the client's ledger (see the `claims-ledger` skill): already Verified, transferable, Pending, or a true gap.
@@ -31,7 +31,7 @@ When preparing a strategy note, quarterly review or development plan:
 ## Output
 
 - Recording: the signals log on the research issue.
-- Analysis: a short section in the strategy note or review: period, top recurring requirements, gaps worth closing (with reasons), search or positioning adjustments.
+- Analysis: a short section in the review or plan: period, top recurring requirements, gaps worth closing (with reasons), search or positioning adjustments.
 
 ## Stop and ask
 

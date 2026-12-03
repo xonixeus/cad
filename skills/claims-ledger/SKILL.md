@@ -36,6 +36,8 @@ The claims ledger is the single source of truth for the client's career facts (`
 | Internal assessment (fit, gaps, coaching) | `Verified` rows, and `Pending` rows **labeled as Pending** |
 | Never | `Disputed` or `Superseded` rows as fact; `Use: No` rows outside internal discussion |
 
+**A fact the client states during document work.** When the client states a career fact in their own comment on a document's issue, Sherlock may use it in that draft before it is in the ledger (`cad:TEAM.md` §7). Mark it in the claim map as `client-stated, not yet in the ledger`, link the comment, and post a ledger proposal for it at handoff. Maestro writes it to the ledger before accepting the document. This covers only the client's own statement on that issue; it never covers a fact from a posting, a web page, an old resume or another issue.
+
 Rules that always apply:
 
 - Ranges stay ranges. Never quote only the top of a range or a single figure.

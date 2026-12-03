@@ -7,14 +7,14 @@ description: Draft the client's LinkedIn headline, About section, experience ent
 
 ## When to use
 
-- Scribe: drafting profile sections or posts.
-- Watson: advising on positioning, brand and post strategy.
+- Drafting profile sections or posts.
+- Advising on positioning, brand and post strategy.
 
 The department never publishes, posts or edits any external profile (`cad:TEAM.md` §6). Everything here is a draft for the client.
 
 ## Before you start
 
-1. `client:knowledge/POSITIONING.md`: approved positioning (P1), headline (P2) and summary (P3). If positioning is missing, ask Maestro to involve Watson first.
+1. `client:knowledge/POSITIONING.md`: approved positioning (P1), headline (P2) and summary (P3). If positioning is missing, propose it with `career-strategy` first, through Maestro.
 2. `client:knowledge/CLAIMS_LEDGER.md`: only Verified, Use `Resume` claims for anything stated as fact.
 3. For first-person posts: `client:personality_profile/CONTEXT.md` and the client's communication preferences.
 

@@ -1,13 +1,13 @@
 # CAD — Career Advancement Department
 
-An AI career team that runs on [Multica](https://github.com/multica-ai/multica). Four agents work together for a person — the **client** — across their whole career, not just the next job:
+An AI career team that runs on [Multica](https://github.com/multica-ai/multica). Two agents work for a person — the **client** — across their whole career, not just the next job:
 
 | Agent | Role |
 | --- | --- |
-| **Maestro** | Project manager: priorities, assignments, quality acceptance, reports, and the client's records |
-| **Sherlock** | Reverse recruiter: finds and assesses opportunities, monitors target companies, tracks market signals |
-| **Watson** | Career coach: positioning, development planning, interview and offer preparation, career reviews |
-| **Scribe** | Writer: resumes, cover letters, application answers, LinkedIn content |
+| **Maestro** | Lead: priorities, assignments, checking and accepting work, reports, and the client's records. Holds the push and email credentials and never browses the web. |
+| **Sherlock** | Career specialist: finds and assesses opportunities, tracks market signals, proposes positioning, writes resumes, cover letters, application answers and LinkedIn content, and prepares interview and offer material. Holds no credentials. |
+
+Two agents are enough because the methods live in skills, not in roles. The split that remains is a safety boundary: the agent that reads the open web cannot push or send, and the agent that can push and send does not read the open web.
 
 The department prepares materials and advice. It never applies, contacts employers, or posts anything; the client decides and acts.
 
@@ -20,7 +20,7 @@ The department and the people it serves are kept in separate repositories:
 
 Each client gets a Multica project linked to both repositories, so the same agents tailor their work to whoever the project is for, and never mix clients.
 
-The work is modular. The charter holds the rules that always apply, each `AGENTS.md` holds one role's responsibilities and judgment, and each skill holds one reusable method — with templates and scripts where useful — that several agents can load:
+The work is modular. The charter holds the rules that always apply, each `AGENTS.md` holds one role's responsibilities and judgment, and each skill holds one reusable method, with templates and scripts where useful:
 
 | Skill | Purpose |
 | --- | --- |
@@ -44,6 +44,9 @@ The work is modular. The charter holds the rules that always apply, each `AGENTS
 | `resume-truth-check` | Check every claim in a document against the ledger before it goes out |
 | `ats-compatibility-check` | Check a resume file the way an applicant tracking system parses it |
 | `owner-profile-interview` | Interview the client to build their owner profile for their approval |
+| `career-strategy` | Positioning proposals, the quarterly career review and development planning |
+| `client-report` | What each report to the client contains and how it is delivered |
+| `pipeline-tracking` | The opportunity pipeline and the record of applications submitted |
 
 Skills follow the standard `SKILL.md` format, so they can also be used outside CAD.
 
@@ -55,7 +58,7 @@ Principles that run through everything:
 
 ## Get started
 
-Read [`docs/SETUP.md`](docs/SETUP.md). In short: set up a Multica runtime, create the four agents from `agents/`, import the skills from `skills/` and attach them, create a private client repository from `templates/client/`, link both repositories to a project, and run the deployment checks.
+Read [`docs/SETUP.md`](docs/SETUP.md). In short: set up a Multica runtime, create the two agents from `agents/`, import the skills from `skills/` and attach them, create a private client repository from `templates/client/`, link both repositories to a project, and run the deployment checks.
 
 ## Repository layout
 

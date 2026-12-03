@@ -15,7 +15,7 @@
 
 ## Contact details for documents
 
-The details Scribe puts at the top of resumes and letters. Confidential; never use them anywhere else.
+The details Sherlock puts at the top of resumes and letters. Confidential; never use them anywhere else.
 
 | Field | Value |
 | --- | --- |

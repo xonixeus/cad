@@ -1,6 +1,6 @@
 ---
 name: opportunity-assessment
-description: Assess whether a job opportunity suits the client — hard constraints, fit against verified evidence, alignment with approved career paths, and compensation — and rate it Top-tier, Qualified or Not qualified, flagging strategic ambiguity. Use for Sherlock's assessments, Watson's second opinions, and Maestro's triage.
+description: Assess whether a job opportunity suits the client — hard constraints, fit against verified evidence, alignment with approved career paths, and compensation — and rate it Top-tier, Qualified or Not qualified, flagging strategic ambiguity. Use for Sherlock's assessments and for Maestro's check of them before presenting.
 ---
 
 # Opportunity Assessment
@@ -10,8 +10,7 @@ The department's single method for judging an opportunity, so ratings mean the s
 ## When to use
 
 - Sherlock: every discovered opportunity.
-- Watson: second opinions on Top-tier or strategically ambiguous opportunities.
-- Maestro: deciding what happens next, and checking an assessment before presenting it.
+- Maestro: checking the assessment of every Top-tier or strategically ambiguous opportunity before presenting it, and deciding what happens next.
 
 ## Before you start
 
@@ -43,9 +42,16 @@ A target company never exempts a role from constraints, and priority never lower
 
 Use `templates/assessment.md`. For Not qualified roles, a one-line entry with the reason is enough.
 
-## Second opinions (Watson)
+## Maestro's check
 
-State whether you agree with the rating and why, focusing on long-term value, risks and fit with the positioning. Keep it short. Disagreement goes to Maestro with evidence.
+For a Top-tier or strategically ambiguous opportunity, read the assessment against the ledger and the client's preferences before it goes in a report. Do not open the posting or research the employer yourself; work from what Sherlock recorded, and send it back if a source URL, verification date or evidence ID is missing.
+
+1. Do the hard constraints pass on the posting text Sherlock quoted?
+2. Does each cited ledger ID say what the fit table claims, at the stated type (Verified, Transferable, Pending)?
+3. Is the rating consistent with the definitions above?
+4. Long-term value: growth, risks, and fit with `client:knowledge/POSITIONING.md`.
+
+State in two or three lines whether you agree with the rating and why. If you disagree, present the role to the client with both views (`cad:TEAM.md` §12); do not change Sherlock's rating silently.
 
 ## Stop and ask
 

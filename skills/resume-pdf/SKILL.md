@@ -9,7 +9,7 @@ Formatting, production and validation for every PDF the department delivers. Con
 
 ## When to use
 
-- Scribe: producing any PDF (resumes, and cover letters when a PDF is requested).
+- Sherlock: producing any PDF (resumes, and cover letters when a PDF is requested).
 - Maestro: confirming the checks were actually performed and their results.
 
 ## Before you start

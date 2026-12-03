@@ -1,14 +1,14 @@
 ---
 name: cover-letter-and-answers
-description: Write employer-specific cover letters and application-form answers (including "why this company", motivation and behavioral questions) from the client's verified facts. Use when a client pursuing a role needs a cover letter or written answers, or when Watson advises on their messaging.
+description: Write employer-specific cover letters and application-form answers (including "why this company", motivation and behavioral questions) from the client's verified facts. Use when a client pursuing a role needs a cover letter or written answers and when Maestro reviews them.
 ---
 
 # Cover Letters and Application Answers
 
 ## When to use
 
-- Scribe: drafting a cover letter or answers to application questions for a role the client is pursuing.
-- Watson: advising on the messaging or reviewing a draft's strategy.
+- Sherlock: drafting a cover letter or answers to application questions for a role the client is pursuing.
+- Maestro: reviewing a letter or answers against this skill's standards.
 
 Documents start only after the client says they will pursue the role (`cad:TEAM.md` §10).
 

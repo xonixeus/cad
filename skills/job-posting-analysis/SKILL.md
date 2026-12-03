@@ -5,15 +5,15 @@ description: "Use when given a job posting to assess, tailor a resume for, or pr
 
 # Job posting analysis
 
-Turn any job posting into a structured brief so Sherlock, Watson and Scribe all work from the same reading of it, and later steps (opportunity assessment, ledger matching, bullet writing, truth and ATS checks) can build on it. The core is quantitative content analysis: count and code what the posting says, don't guess what the employer wants.
+Turn any job posting into a structured brief so every later step works from the same reading of it, and later steps (opportunity assessment, ledger matching, bullet writing, truth and ATS checks) can build on it. The core is quantitative content analysis: count and code what the posting says, don't guess what the employer wants.
 
 The skill works the same for every industry, role and level, from an entry-level warehouse job to a hospital nurse to a chief financial officer. Every term in the output comes from the posting itself. The categories below are containers, not a checklist: a category the posting doesn't touch stays empty.
 
 ## When to use
 
 - Sherlock: every posting you consider, before assessing it.
-- Scribe: before tailoring a resume, cover letter or application answers.
-- Watson: before a second opinion, interview pack or profile alignment.
+- Before tailoring a resume, cover letter or application answers.
+- Before an interview pack or profile alignment.
 
 If a brief for the same posting is already on the issue and the posting hasn't changed, reuse it instead of redoing it.
 

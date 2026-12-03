@@ -2,6 +2,24 @@
 
 Changes to the universal department (`cad`): charter, agent instructions, environment, setup guide and client template. Newest first. Each client's own changes are logged in that client's `governance/CHANGELOG.md`.
 
+## v6.0 — 2026-12-03 — Two agents
+
+The department goes from four agents to two. The methods already lived in skills; the roles that remain differ in credentials and tools, not in specialty.
+
+| Change | Files |
+| --- | --- |
+| **Sherlock** (career specialist) now does the work of the former Sherlock, Watson and Scribe through skills: research, assessment, strategy, the owner-profile interview, every career document, and interview and offer preparation. It holds no credentials and has the browser and job-alert tools. **Maestro** (lead) keeps the push and email credentials, the client repository, reports and acceptance, and never browses | `TEAM.md` §4, §5, §7, §13, `agents/sherlock/AGENTS.md`, `agents/maestro/AGENTS.md`; `agents/watson/` and `agents/scribe/` removed |
+| Review rounds: Sherlock hands off only after its own truth, ATS and PDF checks pass; Maestro reviews in one pass and returns every correction in one comment without rewriting; at most two rounds, then the open points go to the client; on a document issue the client talks to Sherlock | `TEAM.md` §11, `skills/document-handoff/` |
+| A fact the client states on a document's issue may be used in that draft before it is in the ledger, marked `client-stated, not yet in the ledger`; Maestro writes it to the ledger before accepting | `TEAM.md` §7, `skills/claims-ledger/SKILL.md`, `skills/resume-truth-check/SKILL.md` |
+| "Strategic Review" state removed. Maestro checks the assessment of every Top-tier or strategically ambiguous opportunity before presenting it, and puts both views to the client when it disagrees | `TEAM.md` §10, §12, `skills/opportunity-assessment/` |
+| Bullet standard: action verb + method or scope + posting keyword + result, in 15 to 25 words; three to six bullets per recent role; top must-have first; a number only when the ledger records it. The truth check now checks bullets against it | `skills/resume-bullet-writer/SKILL.md`, `skills/resume-writing/SKILL.md`, `skills/resume-truth-check/SKILL.md` |
+| New skill `career-strategy`: positioning proposals, quarterly career review, development planning (from the former Watson instructions) | `skills/career-strategy/SKILL.md` |
+| New skill `client-report`: report contents, quiet-day and failure rules, delivery. The weekly strategy note becomes part of the week's first report | `skills/client-report/SKILL.md` |
+| New skill `pipeline-tracking`: the opportunities table and a new Applications table (date applied, documents used, status, next step) | `skills/pipeline-tracking/SKILL.md`, `templates/client/operations/PIPELINE.md` |
+| Sweep scope by operating mode, target-company coverage, pre-presenting checks and the not-qualified log moved from agent instructions into the skill. Maestro samples the log quarterly; the monthly audit is dropped | `skills/research-methods/SKILL.md` |
+| Other skills, the environment file, the setup guide (two agents, 23 skills, new matrix and deployment checks) and the client template reworded for two agents | `skills/*`, `governance/ENVIRONMENT.md`, `docs/SETUP.md`, `README.md`, `templates/client/*` |
+| Existing installations: rename nothing; attach the former Watson and Scribe skills to Sherlock, archive Watson and Scribe, reassign their open issues to Sherlock, update the Report autopilot prompt (SETUP B6), and have Maestro apply the template wording changes and the Applications table to each client repository | — |
+
 ## v5.11 — 2026-12-01 — Research-sources record
 
 | Change | Files |

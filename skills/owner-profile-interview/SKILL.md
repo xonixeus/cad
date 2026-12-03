@@ -5,7 +5,7 @@ description: "Use when building or revising a client's owner profile (client:per
 
 # Owner profile interview
 
-Interview the client, conversationally, to learn how they like to work with the department and what matters to them, then draft their owner profile (`client:personality_profile/`) for their approval. Watson runs it as a required onboarding step, after Maestro's `career-history-interview`, and again when the client wants to revise the profile.
+Interview the client, conversationally, to learn how they like to work with the department and what matters to them, then draft their owner profile (`client:personality_profile/`) for their approval. Sherlock runs it as a required onboarding step, after Maestro's `career-history-interview`, and again when the client wants to revise the profile.
 
 The profile describes values and working preferences. It is **never** a source of career facts, and it is not a psychological assessment. Career facts belong in the claims ledger (`claims-ledger` skill); if the client mentions one, note it for Maestro as a ledger proposal instead of putting it in the profile.
 
@@ -26,7 +26,7 @@ One file at a time, in this order. Each file's template says what it covers.
 3. **`QUALITY_STANDARDS.md`:** what "done" and "good" mean to them for resumes, letters and reports. Trade-offs they accept under deadline pressure, and checks they want before anything reaches them.
 4. **`COGNITION.md`:** how they learn, weigh evidence, troubleshoot and make decisions. For example, whether they want options with a recommendation or one answer, and how they judge a claim.
 5. **`PERSONALITY.md`:** what motivates them in work, the values they want a role and employer to share, and boundaries the department must respect.
-6. **`CONTEXT.md`:** influences, strengths they recognize in themselves, work-style or strengths assessments they have taken and want used, and examples that illustrate how they work. Scribe uses this file for first-person writing, so ask how they sound when they write about themselves.
+6. **`CONTEXT.md`:** influences, strengths they recognize in themselves, work-style or strengths assessments they have taken and want used, and examples that illustrate how they work. This file is used for first-person writing, so ask how they sound when they write about themselves.
 
 ## How to interview
 

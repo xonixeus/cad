@@ -9,15 +9,15 @@ Connects who the client is (their owner profile) with what a role and employer v
 
 ## When to use
 
-- Watson: culture-fit judgment in second opinions, interview preparation, positioning advice.
-- Scribe: cover letters, resume summaries, application answers and first-person LinkedIn content, when the posting signals that values or work style matter.
+- Culture-fit judgment in interview preparation and positioning advice.
+- Cover letters, resume summaries, application answers and first-person LinkedIn content, when the posting signals that values or work style matter.
 
 Use it only when the posting or company brief contains real culture or values signals. If there are none, say so and skip it.
 
 ## Before you start
 
 1. The posting analysis (culture and values signals) from `job-posting-analysis`, and a company brief from `company-research` if one exists.
-2. The profile files you are allowed to read (`cad:TEAM.md` §13): Watson reads all of `client:personality_profile/`; Scribe reads `QUALITY_STANDARDS.md` and `CONTEXT.md`. Use only files that exist and are not empty.
+2. The profile files you are allowed to read (`cad:TEAM.md` §13): for documents, `QUALITY_STANDARDS.md` and `CONTEXT.md`; for coaching, interview preparation and positioning, all of `client:personality_profile/`. Use only files that exist and are not empty.
 3. Remember: the profile describes values and preferences. **It is never evidence of career facts.**
 
 ## Steps
@@ -27,8 +27,8 @@ Use it only when the posting or company brief contains real culture or values si
 3. **Find tensions:** signals that conflict with the client's stated preferences or boundaries (for example, a stated dislike of a working style the role demands). These matter as much as matches.
 4. **Find proof:** for each match you want to use externally, look for a Verified, Use `Resume` ledger row that shows the trait in action. A trait without proof can shape tone and emphasis, but it is not stated as an accomplishment.
 5. **Recommend expression,** for each strong match:
-   - **Documents (Scribe):** where it belongs (cover letter opening, summary line, an answer), the proof (ledger IDs), and wording that shows rather than asserts ("built a peer-review process adopted by three teams" instead of "I am collaborative").
-   - **Interviews (Watson):** a story built on Verified claims, and how to discuss any tension honestly.
+   - **Documents:** where it belongs (cover letter opening, summary line, an answer), the proof (ledger IDs), and wording that shows rather than asserts ("built a peer-review process adopted by three teams" instead of "I am collaborative").
+   - **Interviews:** a story built on Verified claims, and how to discuss any tension honestly.
 6. **Respect privacy and dignity.** Never disclose profile content the client would not expect in a professional document (health, family, beliefs, assessment results) unless the client asked for it. Self-reported assessments (for example, work-style or strengths tools) may inform emphasis but are named in a document only if the client approves.
 
 ## Output

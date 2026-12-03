@@ -7,7 +7,7 @@ description: "Use when a resume file is ready to submit: checks it the way an ap
 
 Check a finished resume file for how an applicant tracking system (ATS) is likely to read it. ATS products differ, so this checks against the common baseline that most parsers handle reliably, not any one vendor.
 
-It adds the parser's-eye view to the mechanical PDF checks in `resume-pdf` (`check_pdf.sh`); it doesn't replace them. Scribe runs it before handoff; Maestro may rerun it in review.
+It adds the parser's-eye view to the mechanical PDF checks in `resume-pdf` (`check_pdf.sh`); it doesn't replace them. Sherlock runs it before handoff; Maestro may rerun it in review.
 
 Works for any client, field, level and language.
 

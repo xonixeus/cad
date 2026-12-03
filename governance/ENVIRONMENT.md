@@ -9,7 +9,7 @@ The department runs on **Multica**.
 | Multica concept | How CAD uses it |
 | --- | --- |
 | Workspace | Holds the department's agents, projects, issues and autopilots. One workspace can serve several clients. |
-| Agents | Maestro, Sherlock, Watson, Scribe. Each agent's Instructions field holds a copy of its `cad:agents/<name>/AGENTS.md`. |
+| Agents | Maestro and Sherlock. Each agent's Instructions field holds a copy of its `cad:agents/<name>/AGENTS.md`. |
 | Skills | Workspace skills imported from `cad:skills/<name>/` (GitHub folder import) and attached to agents as listed in each `AGENTS.md` and `cad:docs/SETUP.md` A4. After a skill changes in `cad`, refresh it in Multica (`multica skill refresh <id>`); agent assignments are kept. |
 | Projects | One project per client (for example **CAD: Alex**), optionally plus one project per base resume (for example **CAD: Alex — Base: Data Analytics**). Every project of a client links the same two repositories. Client repositories are attached only as project resources, never added to the workspace's repository list, which every task can see. |
 | Issues | All assignments, handoffs, findings, proposals, questions and approval records |
@@ -24,7 +24,7 @@ Every client project links two repositories as project resources. Each task runs
 | `cad` | Public | `TEAM.md`, `agents/`, `skills/`, `governance/` (this file, change log), `docs/`, `templates/client/` | The operator only |
 | Client repository (for example `cad-alex`) | Private | `CLIENT.md`, `governance/`, `knowledge/`, `personality_profile/`, `operations/`, `deliverables/`, `scripts/` | Maestro, within the client's approvals |
 
-**Git permissions.** All agents can read both repositories. Only Maestro holds push credentials, and they cover client repositories only. Sherlock, Watson and Scribe cannot push.
+**Git permissions.** All agents can read both repositories. Only Maestro holds push credentials, and they cover client repositories only. Sherlock cannot push.
 
 **Persistence.** Task workspaces are temporary. Anything that must survive a task goes in a Multica issue (all agents) or a commit to the client repository (Maestro only). Never rely on a file left in a task workspace.
 
@@ -34,7 +34,7 @@ Every client project links two repositories as project resources. Each task runs
 
 ## Browser (runtime requirements)
 
-Sherlock and Watson get a headless browser through the **Playwright MCP server** (`@playwright/mcp`), attached as each agent's MCP configuration in Multica. Scribe and Maestro do not: Scribe works from the ledger and captured postings, and Maestro holds the push and email credentials, so it is kept away from untrusted pages. The `research-methods` skill says when and how to use it (read only).
+Sherlock gets a headless browser through the **Playwright MCP server** (`@playwright/mcp`), attached as its MCP configuration in Multica. Maestro does not: it holds the push and email credentials, so it is kept away from untrusted pages. The `research-methods` skill says when and how to use it (read only).
 
 - Node.js 22 and npm, the `@playwright/mcp` package pinned to an exact version, and Playwright's Chromium with its system libraries.
 - Run it headless and isolated (`--headless --isolated --browser chromium`) so each run has a fresh in-memory profile with no saved cookies or logins. Set `--output-dir` to a directory outside task workspaces.
@@ -48,7 +48,7 @@ Clients' saved-search alerts from job boards arrive by email at each client's jo
 
 ## PDF production (runtime requirements)
 
-The runtime that executes Scribe's tasks must provide the following. Verify them on first use and report anything missing.
+The runtime that executes Sherlock's document tasks must provide the following. Verify them on first use and report anything missing.
 
 Fonts (Liberation Sans; Ubuntu/Debian `fonts-liberation` default paths):
 

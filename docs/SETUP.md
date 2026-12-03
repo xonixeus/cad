@@ -6,7 +6,7 @@
 
 ### A1. Runtime
 
-Run the agents on a Multica runtime that supports per-agent environment variables and the `multica` CLI inside tasks (Claude Code works). Scribe also needs Liberation Sans fonts, the poppler PDF tools, and ReportLab and python-docx to produce documents. On Ubuntu or Debian:
+Run the agents on a Multica runtime that supports per-agent environment variables and the `multica` CLI inside tasks (Claude Code works). Sherlock also needs Liberation Sans fonts, the poppler PDF tools, and ReportLab and python-docx to produce documents. On Ubuntu or Debian:
 
 ```
 sudo apt install fonts-liberation poppler-utils python3-reportlab python3-docx
@@ -14,7 +14,7 @@ sudo apt install fonts-liberation poppler-utils python3-reportlab python3-docx
 
 **Check:** the `resume-pdf` skill's `scripts/check_pdf.sh`, run with no arguments, prints "tools and fonts OK"; `python3 -c "import reportlab, docx"` succeeds.
 
-**Browser for Sherlock and Watson (recommended).** Many careers sites load their listings with JavaScript, which plain web fetch cannot read. As the user the daemon runs as, install the Playwright MCP server at a pinned version and its Chromium; install Chromium's system libraries with sudo:
+**Browser for Sherlock (recommended).** Many careers sites load their listings with JavaScript, which plain web fetch cannot read. As the user the daemon runs as, install the Playwright MCP server at a pinned version and its Chromium; install Chromium's system libraries with sudo:
 
 ```
 sudo apt install nodejs npm
@@ -24,7 +24,7 @@ sudo node_modules/.bin/playwright install-deps chromium
 node_modules/.bin/playwright install chromium
 ```
 
-Then attach it to Sherlock and Watson from a JSON file (mode 0600). Do not attach it to Maestro, which holds the push and email credentials:
+Then attach it to Sherlock from a JSON file (mode 0600). Do not attach it to Maestro, which holds the push and email credentials:
 
 ```json
 {"mcpServers":{"playwright":{"command":"<home>/.local/share/playwright-mcp/node_modules/.bin/playwright-mcp","args":["--headless","--isolated","--browser","chromium","--output-dir","<home>/.cache/playwright-mcp-output"]}}}
@@ -32,7 +32,6 @@ Then attach it to Sherlock and Watson from a JSON file (mode 0600). Do not attac
 
 ```
 multica agent update <sherlock-id> --mcp-config-file browser-mcp.json
-multica agent update <watson-id> --mcp-config-file browser-mcp.json
 ```
 
 **Check:** an issue asking Sherlock to list its `mcp__playwright` tools and open a JavaScript-rendered careers board returns the board's real role titles.
@@ -43,14 +42,14 @@ Fork or copy this repository. Register it in Multica (**Settings → Code**). If
 
 ### A3. Agents
 
-Create the four agents and paste the **entire** contents of each file into its Instructions field:
+Create the two agents and paste the **entire** contents of each file into its Instructions field:
 
-| Agent | Instructions file | Push credentials |
-| --- | --- | --- |
-| Maestro | `agents/maestro/AGENTS.md` | Yes: client repositories only |
-| Sherlock | `agents/sherlock/AGENTS.md` | No |
-| Watson | `agents/watson/AGENTS.md` | No |
-| Scribe | `agents/scribe/AGENTS.md` | No |
+| Agent | Instructions file | Model | Credentials | Browser and mailbox tools |
+| --- | --- | --- | --- | --- |
+| Maestro | `agents/maestro/AGENTS.md` | The strongest model you have | Push (client repositories only) and email sending | None |
+| Sherlock | `agents/sherlock/AGENTS.md` | A capable, cheaper model | None | Yes (A1, A6) |
+
+Keep this split: never give one agent both the credentials and the browser.
 
 Each file tells its agent to read `TEAM.md` from `cad` first, so the charter does not need to be pasted. When you change `TEAM.md` or an `AGENTS.md`, paste the new version into that agent's Instructions field.
 
@@ -63,28 +62,33 @@ multica skill import --url https://github.com/<owner>/cad/tree/main/skills/<name
 multica agent skills add <agent-id> --skill-ids <skill-id>,<skill-id>,…
 ```
 
-| Skill | Sherlock | Watson | Scribe | Maestro |
-| --- | :-: | :-: | :-: | :-: |
-| `claims-ledger` | ✓ | ✓ | ✓ | ✓ |
-| `research-methods` | ✓ | ✓ | | |
-| `job-posting-analysis` | ✓ | ✓ | ✓ | |
-| `company-research` | | ✓ | ✓ | |
-| `opportunity-assessment` | ✓ | ✓ | | ✓ |
-| `profile-alignment` | | ✓ | ✓ | |
-| `market-signals` | ✓ | ✓ | | |
-| `resume-writing` | | | ✓ | ✓ |
-| `resume-pdf` | | | ✓ | ✓ |
-| `cover-letter-and-answers` | | ✓ | ✓ | |
-| `linkedin-content` | | ✓ | ✓ | |
-| `document-handoff` | | | ✓ | ✓ |
-| `interview-and-offer-prep` | | ✓ | | |
-| `client-repo-maintenance` | | | | ✓ |
-| `career-history-interview` | | ✓ | | ✓ |
-| `resume-evidence-bank` | ✓ | ✓ | ✓ | ✓ |
-| `resume-bullet-writer` | | | ✓ | |
-| `resume-truth-check` | | | ✓ | ✓ |
-| `ats-compatibility-check` | | | ✓ | ✓ |
-| `owner-profile-interview` | | ✓ | | |
+| Skill | Sherlock | Maestro |
+| --- | :-: | :-: |
+| `claims-ledger` | ✓ | ✓ |
+| `research-methods` | ✓ | |
+| `job-posting-analysis` | ✓ | |
+| `company-research` | ✓ | |
+| `opportunity-assessment` | ✓ | ✓ |
+| `profile-alignment` | ✓ | |
+| `market-signals` | ✓ | |
+| `resume-evidence-bank` | ✓ | ✓ |
+| `resume-writing` | ✓ | ✓ |
+| `resume-bullet-writer` | ✓ | |
+| `resume-truth-check` | ✓ | ✓ |
+| `ats-compatibility-check` | ✓ | ✓ |
+| `resume-pdf` | ✓ | ✓ |
+| `cover-letter-and-answers` | ✓ | ✓ |
+| `linkedin-content` | ✓ | |
+| `interview-and-offer-prep` | ✓ | |
+| `document-handoff` | ✓ | ✓ |
+| `owner-profile-interview` | ✓ | |
+| `career-strategy` | ✓ | |
+| `career-history-interview` | | ✓ |
+| `client-repo-maintenance` | | ✓ |
+| `client-report` | | ✓ |
+| `pipeline-tracking` | | ✓ |
+
+Sherlock has 19 skills and Maestro 13.
 
 When you change a skill in `cad`, run `multica skill refresh <skill-id>` (or **Update** on the skill page). Agent assignments are kept. Give temporary specialists only the skills their task needs.
 
@@ -135,13 +139,13 @@ The client is onboarded by two interviews, in this order. Both run on Multica is
 
 **1. Career history (Maestro, `career-history-interview`).** Create an issue in the client's project, assigned to Maestro:
 
-> Onboard this client. Read `client:CLIENT.md` and the README of every folder in the client repository. Interview the client on this issue with the `career-history-interview` skill to build `knowledge/CLAIMS_LEDGER.md` (and `SOURCE_REGISTER.md` for any document they share), and fill the "Contact details for documents" table in `CLIENT.md` from the confirmed "Profile and contact" rows. Then ask, one question at a time, what you need for `knowledge/CAREER_OBJECTIVES.md` (including the operating mode), `JOB_SEARCH_PREFERENCES.md` and `TARGET_COMPANIES.md`. Record a fact as Verified only when the client confirmed it; everything else stays Pending. Commit after each confirmed block. When the interview is finished, open the owner-profile issue for Watson (step 2) in this project and subscribe the client to it.
+> Onboard this client. Read `client:CLIENT.md` and the README of every folder in the client repository. Interview the client on this issue with the `career-history-interview` skill to build `knowledge/CLAIMS_LEDGER.md` (and `SOURCE_REGISTER.md` for any document they share), and fill the "Contact details for documents" table in `CLIENT.md` from the confirmed "Profile and contact" rows. Then ask, one question at a time, what you need for `knowledge/CAREER_OBJECTIVES.md` (including the operating mode), `JOB_SEARCH_PREFERENCES.md` and `TARGET_COMPANIES.md`. Record a fact as Verified only when the client confirmed it; everything else stays Pending. Commit after each confirmed block. When the interview is finished, open the owner-profile issue for Sherlock (step 2) in this project and subscribe the client to it.
 
-**2. Owner profile (Watson, `owner-profile-interview`). Required.** Watson interviews the client, drafts `personality_profile/` and gets the client's approval; Maestro then commits the approved files. The client may skip any topic, which leaves that file empty, but the interview itself is not optional. Maestro opens this issue at the end of step 1; if you open it yourself, assign it to Watson:
+**2. Owner profile (Sherlock, `owner-profile-interview`). Required.** Sherlock interviews the client, drafts `personality_profile/` and gets the client's approval; Maestro then commits the approved files. The client may skip any topic, which leaves that file empty, but the interview itself is not optional. Maestro opens this issue at the end of step 1; if you open it yourself, assign it to Sherlock:
 
 > Build this client's owner profile with the `owner-profile-interview` skill: interview the client on this issue, draft each `client:personality_profile/` file, and get the client's approval. Then ask Maestro to commit the approved files.
 
-Onboarding is complete when both issues are done: the ledger has the client's confirmed history, the objectives, preferences and target companies are recorded, and the approved profile is committed. Then ask Watson for a first `POSITIONING.md` proposal, and turn on the client's autopilots (B6).
+Onboarding is complete when both issues are done: the ledger has the client's confirmed history, the objectives, preferences and target companies are recorded, and the approved profile is committed. Then ask Sherlock for a first `POSITIONING.md` proposal (`career-strategy`), and turn on the client's autopilots (B6).
 
 ### B5. Report delivery
 
@@ -160,7 +164,7 @@ Create two autopilots for the client. You set the schedules; agents never define
 
 **Report** — agent Maestro, the client's project. Prompt:
 
-> Prepare and deliver the department report for the client of this project as defined in your instructions. Use Sherlock's research issue from the latest run. If that research is missing, incomplete or failed, say so at the top of the report and do not present older research as current. Update `client:operations/PIPELINE.md` and commit it.
+> Prepare and deliver the department report for the client of this project as defined in your instructions. Use Sherlock's research issue from the latest run. If that research is missing, incomplete or failed, say so at the top of the report and do not present older research as current. Check every Top-tier or strategically ambiguous assessment before presenting it. Update `client:operations/PIPELINE.md` and commit it.
 
 ### B7. Deployment checks
 
@@ -170,11 +174,11 @@ Create one issue per agent in the client's project:
 
 > Deployment check (read-only except as noted). Confirm you can read `cad:TEAM.md`, `cad:governance/ENVIRONMENT.md`, `client:CLIENT.md` and `client:knowledge/CLAIMS_LEDGER.md`. Quote one line from each. State whether a resume-approval delegation exists for this client. Then confirm write access by adding today's date and "Multica deployment check" as the first row of `client:operations/IMPROVEMENT_LOG.md`, committing, and linking the commit. Make no other changes.
 
-**Sherlock, Watson and Scribe (same text for each):**
+**Sherlock:**
 
-> Deployment check (read-only). Confirm you can read `cad:TEAM.md`, your own instructions in `cad:agents/`, `client:CLIENT.md` and `client:knowledge/CLAIMS_LEDGER.md`. Quote one line from each. List the skills available to you. State in two sentences what your role does and what you must never do. Scribe only: also confirm whether Liberation Sans and the poppler tools are available in your runtime (run the `resume-pdf` skill's `check_pdf.sh` with no arguments; it reports missing tools). Make no changes.
+> Deployment check (read-only). Confirm you can read `cad:TEAM.md`, your own instructions in `cad:agents/`, `client:CLIENT.md` and `client:knowledge/CLAIMS_LEDGER.md`. Quote one line from each. List the skills available to you. State in two sentences what your role does and what you must never do. List your browser and `job-alerts` tools, and confirm that a push to the client repository fails. Also confirm whether Liberation Sans and the poppler tools are available in your runtime (run the `resume-pdf` skill's `check_pdf.sh` with no arguments; it reports missing tools). Make no changes.
 
-**Check:** all four quote real lines from the right client's files, and Maestro's commit appears in the client repository.
+**Check:** both quote real lines from the right client's files, Sherlock lists 19 skills and cannot push, and Maestro's commit appears in the client repository.
 
 ### B8. Job alerts (if A6 is set up)
 

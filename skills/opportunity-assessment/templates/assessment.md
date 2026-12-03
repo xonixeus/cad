@@ -30,4 +30,4 @@
 - …
 
 ## Recommended next action
-<present to client / Watson second opinion / pass, and why>
+<present to client / Maestro's check first (Top-tier or ambiguous) / pass, and why>

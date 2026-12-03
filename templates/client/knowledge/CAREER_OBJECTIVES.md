@@ -9,7 +9,7 @@ The client's confirmed direction. Maestro records changes only after the client 
 
 ## Career Paths Approved for Active Investigation
 
-The paths Sherlock searches and Watson positions for, in priority order. For each: the path, example titles, and why it fits.
+The paths the department searches and positions for, in priority order. For each: the path, example titles, and why it fits.
 
 ## Long-Term Direction
 

@@ -7,7 +7,7 @@ description: Prepare the client for interviews (interview pack with priorities, 
 
 ## When to use
 
-- Watson: when the client reports an interview (interview pack) or an offer (negotiation brief).
+- Sherlock: when the client reports an interview (interview pack) or an offer (negotiation brief).
 - A temporary mock-interviewer specialist created by Maestro for one interview.
 
 ## Before you start

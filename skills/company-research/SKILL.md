@@ -1,16 +1,17 @@
 ---
 name: company-research
-description: Build a concise, sourced brief on one employer — what it does, its situation and recent news, culture and values, the team or function, how it hires, and pay signals. Use before interview preparation, a cover letter, a second opinion on a top-tier role, or an offer brief.
+description: Build a concise, sourced brief on one employer — what it does, its situation and recent news, culture and values, the team or function, how it hires, and pay signals. Use before interview preparation, a cover letter, the assessment of a top-tier role, or an offer brief.
 ---
 
 # Company Research
 
-A short, sourced employer brief that several agents can reuse for the same opportunity.
+A short, sourced employer brief that can be reused for the same opportunity.
 
 ## When to use
 
-- Watson: interview packs, second opinions on top-tier or strategically ambiguous roles, offer briefs.
-- Scribe: cover letters and application answers that need employer-specific content.
+- Interview packs and offer briefs.
+- Cover letters and application answers that need employer-specific content.
+- Assessing a Top-tier or strategically ambiguous role, when the employer's situation affects the rating.
 
 Reuse an existing brief on the issue if it is recent (about 30 days) and nothing material changed.
 

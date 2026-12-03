@@ -4,3 +4,10 @@
 
 | Updated | Employer | Role | Source URL | Rating | State | Project | Issue | Reason (when closed or not pursuing) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Applications
+
+One row per application the client reports, newest first (`pipeline-tracking` skill). Recorded only from the client's own statements.
+
+| Applied | Employer | Role | Documents | Where | Status | Last update | Next step |
+| --- | --- | --- | --- | --- | --- | --- | --- |

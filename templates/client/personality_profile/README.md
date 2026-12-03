@@ -2,7 +2,7 @@
 
 Describes the client's values, working style and preferences so agents can tailor advice and documents. It is **not** a source of career facts, and not a psychological assessment. Which agent reads which file is set in `cad:TEAM.md` §13.
 
-Built during onboarding, a required step: Watson interviews the client with the `owner-profile-interview` skill, labels each point **Client-stated** or **Operational translation** (guidance derived from their statements), and gets the client's approval; Maestro then commits it. The client may skip any topic, so a file may stay empty; agents use only what exists.
+Built during onboarding, a required step: Sherlock interviews the client with the `owner-profile-interview` skill, labels each point **Client-stated** or **Operational translation** (guidance derived from their statements), and gets the client's approval; Maestro then commits it. The client may skip any topic, so a file may stay empty; agents use only what exists.
 
 ## How agents use this profile
 
@@ -28,4 +28,4 @@ Built during onboarding, a required step: Watson interviews the client with the 
 | `QUALITY_STANDARDS.md` | What "done" and "good" mean to the client; pre-delivery checks |
 | `COGNITION.md` | How the client learns, reasons and decides |
 | `PERSONALITY.md` | Values, motivation, boundaries |
-| `CONTEXT.md` | Background, influences, strengths and examples (used by Scribe for first-person content) |
+| `CONTEXT.md` | Background, influences, strengths and examples (used for first-person content) |
